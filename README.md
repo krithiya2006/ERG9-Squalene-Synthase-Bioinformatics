@@ -20,8 +20,10 @@ ERG9 plays an important role in the biosynthesis of squalene, a valuable compoun
 - NumPy
 - Matplotlib
 - UniProt
-# References
+# Referencesgit add README.md results/references.
 
+1. **UniProt Consortium.** UniProt entry P29704 — Squalene synthase (ERG9), *Saccharomyces cerevisiae*.
+   https://www.uniprot.org/uniprotkb/P29704/entry
 
 2. **AlphaFold Protein Structure Database.** AlphaFold prediction for ERG9 (P29704).  
    https://alphafold.ebi.ac.uk/entry/P29704
