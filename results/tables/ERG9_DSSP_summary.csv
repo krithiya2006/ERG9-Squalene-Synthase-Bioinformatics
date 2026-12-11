@@ -1,0 +1,10 @@
+DSSP_code,structure,residue_count,percentage
+H,Alpha helix,306,68.92
+G,3-10 helix,14,3.15
+I,Pi helix,5,1.13
+P,Polyproline II helix,9,2.03
+E,Extended beta strand,0,0.0
+B,Isolated beta bridge,2,0.45
+T,Turn,42,9.46
+S,Bend,19,4.28
+.,Loop / other,47,10.59

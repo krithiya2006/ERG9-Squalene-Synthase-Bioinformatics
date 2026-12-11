@@ -21,8 +21,7 @@ ERG9 plays an important role in the biosynthesis of squalene, a valuable compoun
 - Matplotlib
 - UniProt
 
-## Project Status
-In progress.
+
 
 ## Applications
 Understanding ERG9 may support future research into microbial squalene production and its potential applications in cosmetic biotechnology.
