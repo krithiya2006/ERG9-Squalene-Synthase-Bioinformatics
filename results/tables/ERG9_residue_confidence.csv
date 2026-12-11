@@ -1,0 +1,445 @@
+Residue,Position,pLDDT,Confidence_Category
+MET,1,49.97,Very low
+GLY,2,66.25,Low
+LYS,3,70.56,Confident
+LEU,4,70.38,Confident
+LEU,5,73.62,Confident
+GLN,6,76.19,Confident
+LEU,7,75.44,Confident
+ALA,8,75.75,Confident
+LEU,9,84.19,Confident
+HIS,10,87.69,Confident
+PRO,11,87.19,Confident
+VAL,12,88.94,Confident
+GLU,13,91.62,Very high
+MET,14,88.44,Confident
+LYS,15,91.0,Very high
+ALA,16,91.12,Very high
+ALA,17,90.5,Very high
+LEU,18,90.75,Very high
+LYS,19,90.62,Very high
+LEU,20,87.88,Confident
+LYS,21,87.56,Confident
+PHE,22,88.06,Confident
+CYS,23,84.81,Confident
+ARG,24,81.62,Confident
+THR,25,79.06,Confident
+PRO,26,79.81,Confident
+LEU,27,82.44,Confident
+PHE,28,84.94,Confident
+SER,29,77.94,Confident
+ILE,30,69.69,Low
+TYR,31,69.81,Low
+ASP,32,67.38,Low
+GLN,33,60.88,Low
+SER,34,69.81,Low
+THR,35,83.94,Confident
+SER,36,91.75,Very high
+PRO,37,94.38,Very high
+TYR,38,95.25,Very high
+LEU,39,94.44,Very high
+LEU,40,93.81,Very high
+HIS,41,95.62,Very high
+CYS,42,96.12,Very high
+PHE,43,93.62,Very high
+GLU,44,94.62,Very high
+LEU,45,96.19,Very high
+LEU,46,95.5,Very high
+ASN,47,93.31,Very high
+LEU,48,93.06,Very high
+THR,49,92.44,Very high
+SER,50,83.69,Confident
+ARG,51,82.0,Confident
+SER,52,73.38,Confident
+PHE,53,81.88,Confident
+ALA,54,87.44,Confident
+ALA,55,85.75,Confident
+VAL,56,88.5,Confident
+ILE,57,92.88,Very high
+ARG,58,89.0,Confident
+GLU,59,89.12,Confident
+LEU,60,94.06,Very high
+HIS,61,94.75,Very high
+PRO,62,92.5,Very high
+GLU,63,94.19,Very high
+LEU,64,96.25,Very high
+ARG,65,95.06,Very high
+ASN,66,94.31,Very high
+CYS,67,96.88,Very high
+VAL,68,97.31,Very high
+THR,69,96.38,Very high
+LEU,70,97.75,Very high
+PHE,71,98.19,Very high
+TYR,72,97.62,Very high
+LEU,73,97.94,Very high
+ILE,74,98.38,Very high
+LEU,75,97.38,Very high
+ARG,76,96.88,Very high
+ALA,77,97.38,Very high
+LEU,78,96.56,Very high
+ASP,79,94.12,Very high
+THR,80,94.69,Very high
+ILE,81,95.25,Very high
+GLU,82,90.69,Very high
+ASP,83,86.94,Confident
+ASP,84,88.81,Confident
+MET,85,85.38,Confident
+SER,86,89.12,Confident
+ILE,87,91.94,Very high
+GLU,88,92.25,Very high
+HIS,89,90.0,Very high
+ASP,90,93.75,Very high
+LEU,91,95.75,Very high
+LYS,92,95.5,Very high
+ILE,93,96.12,Very high
+ASP,94,97.31,Very high
+LEU,95,97.56,Very high
+LEU,96,97.62,Very high
+ARG,97,97.75,Very high
+HIS,98,98.0,Very high
+PHE,99,98.31,Very high
+HIS,100,98.25,Very high
+GLU,101,98.19,Very high
+LYS,102,97.75,Very high
+LEU,103,97.62,Very high
+LEU,104,96.25,Very high
+LEU,105,96.81,Very high
+THR,106,91.81,Very high
+LYS,107,94.19,Very high
+TRP,108,97.25,Very high
+SER,109,96.38,Very high
+PHE,110,96.19,Very high
+ASP,111,94.38,Very high
+GLY,112,92.19,Very high
+ASN,113,91.12,Very high
+ALA,114,88.75,Confident
+PRO,115,88.19,Confident
+ASP,116,88.69,Confident
+VAL,117,87.88,Confident
+LYS,118,88.19,Confident
+ASP,119,93.75,Very high
+ARG,120,95.38,Very high
+ALA,121,96.0,Very high
+VAL,122,97.31,Very high
+LEU,123,97.5,Very high
+THR,124,96.5,Very high
+ASP,125,96.12,Very high
+PHE,126,97.62,Very high
+GLU,127,97.0,Very high
+SER,128,96.5,Very high
+ILE,129,97.75,Very high
+LEU,130,98.12,Very high
+ILE,131,97.31,Very high
+GLU,132,96.19,Very high
+PHE,133,97.81,Very high
+HIS,134,97.38,Very high
+LYS,135,96.31,Very high
+LEU,136,96.94,Very high
+LYS,137,97.56,Very high
+PRO,138,98.19,Very high
+GLU,139,97.81,Very high
+TYR,140,98.31,Very high
+GLN,141,98.5,Very high
+GLU,142,98.44,Very high
+VAL,143,98.44,Very high
+ILE,144,98.62,Very high
+LYS,145,98.5,Very high
+GLU,146,98.38,Very high
+ILE,147,98.12,Very high
+THR,148,98.31,Very high
+GLU,149,98.44,Very high
+LYS,150,97.81,Very high
+MET,151,96.81,Very high
+GLY,152,97.38,Very high
+ASN,153,96.94,Very high
+GLY,154,93.62,Very high
+MET,155,92.69,Very high
+ALA,156,93.81,Very high
+ASP,157,92.5,Very high
+TYR,158,86.44,Confident
+ILE,159,86.56,Confident
+LEU,160,87.88,Confident
+ASP,161,85.56,Confident
+GLU,162,80.31,Confident
+ASN,163,80.31,Confident
+TYR,164,81.38,Confident
+ASN,165,77.12,Confident
+LEU,166,75.69,Confident
+ASN,167,82.38,Confident
+GLY,168,88.31,Confident
+LEU,169,92.94,Very high
+GLN,170,94.06,Very high
+THR,171,96.12,Very high
+VAL,172,97.06,Very high
+HIS,173,96.44,Very high
+ASP,174,93.62,Very high
+TYR,175,95.44,Very high
+ASP,176,96.56,Very high
+VAL,177,94.19,Very high
+TYR,178,92.69,Very high
+CYS,179,95.31,Very high
+HIS,180,95.88,Very high
+TYR,181,92.75,Very high
+VAL,182,89.44,Confident
+ALA,183,93.38,Very high
+GLY,184,94.56,Very high
+LEU,185,96.38,Very high
+VAL,186,95.56,Very high
+GLY,187,95.62,Very high
+ASP,188,97.19,Very high
+GLY,189,97.56,Very high
+LEU,190,97.62,Very high
+THR,191,97.81,Very high
+ARG,192,97.19,Very high
+LEU,193,98.06,Very high
+ILE,194,97.94,Very high
+VAL,195,97.0,Very high
+ILE,196,96.88,Very high
+ALA,197,97.31,Very high
+LYS,198,96.5,Very high
+PHE,199,96.56,Very high
+ALA,200,95.06,Very high
+ASN,201,87.5,Confident
+GLU,202,88.38,Confident
+SER,203,90.5,Very high
+LEU,204,92.69,Very high
+TYR,205,94.31,Very high
+SER,206,92.44,Very high
+ASN,207,92.69,Very high
+GLU,208,95.06,Very high
+GLN,209,96.38,Very high
+LEU,210,96.69,Very high
+TYR,211,95.94,Very high
+GLU,212,97.12,Very high
+SER,213,98.19,Very high
+MET,214,98.19,Very high
+GLY,215,96.81,Very high
+LEU,216,98.25,Very high
+PHE,217,98.69,Very high
+LEU,218,97.38,Very high
+GLN,219,97.19,Very high
+LYS,220,98.31,Very high
+THR,221,98.31,Very high
+ASN,222,95.62,Very high
+ILE,223,96.19,Very high
+ILE,224,97.81,Very high
+ARG,225,97.56,Very high
+ASP,226,95.5,Very high
+TYR,227,95.69,Very high
+ASN,228,94.06,Very high
+GLU,229,91.25,Very high
+ASP,230,89.69,Confident
+LEU,231,89.88,Confident
+VAL,232,88.88,Confident
+ASP,233,83.06,Confident
+GLY,234,82.88,Confident
+ARG,235,84.56,Confident
+SER,236,86.81,Confident
+PHE,237,92.81,Very high
+TRP,238,96.31,Very high
+PRO,239,96.88,Very high
+LYS,240,96.5,Very high
+GLU,241,97.5,Very high
+ILE,242,98.19,Very high
+TRP,243,97.38,Very high
+SER,244,97.12,Very high
+GLN,245,97.88,Very high
+TYR,246,97.81,Very high
+ALA,247,96.12,Very high
+PRO,248,95.06,Very high
+GLN,249,93.75,Very high
+LEU,250,93.56,Very high
+LYS,251,94.0,Very high
+ASP,252,95.5,Very high
+PHE,253,95.88,Very high
+MET,254,92.0,Very high
+LYS,255,94.25,Very high
+PRO,256,93.62,Very high
+GLU,257,95.31,Very high
+ASN,258,96.12,Very high
+GLU,259,95.62,Very high
+GLN,260,96.94,Very high
+LEU,261,97.62,Very high
+GLY,262,97.56,Very high
+LEU,263,97.94,Very high
+ASP,264,98.31,Very high
+CYS,265,98.44,Very high
+ILE,266,98.38,Very high
+ASN,267,98.62,Very high
+HIS,268,98.69,Very high
+LEU,269,98.75,Very high
+VAL,270,98.75,Very high
+LEU,271,98.75,Very high
+ASN,272,98.62,Very high
+ALA,273,98.75,Very high
+LEU,274,98.81,Very high
+SER,275,98.25,Very high
+HIS,276,98.62,Very high
+VAL,277,98.81,Very high
+ILE,278,98.62,Very high
+ASP,279,98.25,Very high
+VAL,280,98.56,Very high
+LEU,281,98.31,Very high
+THR,282,97.38,Very high
+TYR,283,97.88,Very high
+LEU,284,97.62,Very high
+ALA,285,96.44,Very high
+GLY,286,95.38,Very high
+ILE,287,96.44,Very high
+HIS,288,94.06,Very high
+GLU,289,95.19,Very high
+GLN,290,95.25,Very high
+SER,291,95.12,Very high
+THR,292,96.75,Very high
+PHE,293,97.12,Very high
+GLN,294,95.81,Very high
+PHE,295,96.25,Very high
+CYS,296,97.38,Very high
+ALA,297,97.81,Very high
+ILE,298,96.94,Very high
+PRO,299,96.62,Very high
+GLN,300,98.38,Very high
+VAL,301,98.56,Very high
+MET,302,97.44,Very high
+ALA,303,98.06,Very high
+ILE,304,98.81,Very high
+ALA,305,98.62,Very high
+THR,306,98.31,Very high
+LEU,307,98.69,Very high
+ALA,308,98.62,Very high
+LEU,309,98.19,Very high
+VAL,310,98.31,Very high
+PHE,311,98.44,Very high
+ASN,312,97.06,Very high
+ASN,313,97.06,Very high
+ARG,314,96.56,Very high
+GLU,315,96.25,Very high
+VAL,316,96.5,Very high
+LEU,317,95.94,Very high
+HIS,318,94.25,Very high
+GLY,319,93.19,Very high
+ASN,320,90.56,Very high
+VAL,321,94.06,Very high
+LYS,322,94.06,Very high
+ILE,323,94.06,Very high
+ARG,324,92.19,Very high
+LYS,325,89.44,Confident
+GLY,326,91.25,Very high
+THR,327,94.19,Very high
+THR,328,93.44,Very high
+CYS,329,92.75,Very high
+TYR,330,95.12,Very high
+LEU,331,96.25,Very high
+ILE,332,93.88,Very high
+LEU,333,93.12,Very high
+LYS,334,95.0,Very high
+SER,335,96.25,Very high
+ARG,336,94.44,Very high
+THR,337,96.31,Very high
+LEU,338,97.38,Very high
+ARG,339,96.81,Very high
+GLY,340,97.19,Very high
+CYS,341,98.38,Very high
+VAL,342,98.44,Very high
+GLU,343,98.12,Very high
+ILE,344,98.69,Very high
+PHE,345,98.75,Very high
+ASP,346,98.44,Very high
+TYR,347,98.44,Very high
+TYR,348,98.69,Very high
+LEU,349,98.69,Very high
+ARG,350,98.38,Very high
+ASP,351,98.38,Very high
+ILE,352,98.62,Very high
+LYS,353,97.62,Very high
+SER,354,97.62,Very high
+LYS,355,97.75,Very high
+LEU,356,97.81,Very high
+ALA,357,95.62,Very high
+VAL,358,96.69,Very high
+GLN,359,96.31,Very high
+ASP,360,97.75,Very high
+PRO,361,97.94,Very high
+ASN,362,98.06,Very high
+PHE,363,98.44,Very high
+LEU,364,98.31,Very high
+LYS,365,98.5,Very high
+LEU,366,98.56,Very high
+ASN,367,98.44,Very high
+ILE,368,98.62,Very high
+GLN,369,98.69,Very high
+ILE,370,98.69,Very high
+SER,371,98.44,Very high
+LYS,372,98.62,Very high
+ILE,373,98.69,Very high
+GLU,374,97.94,Very high
+GLN,375,97.12,Very high
+PHE,376,98.25,Very high
+MET,377,98.06,Very high
+GLU,378,96.19,Very high
+GLU,379,96.69,Very high
+MET,380,97.44,Very high
+TYR,381,96.56,Very high
+GLN,382,94.69,Very high
+ASP,383,89.06,Confident
+LYS,384,88.88,Confident
+LEU,385,89.81,Confident
+PRO,386,92.12,Very high
+PRO,387,91.38,Very high
+ASN,388,90.25,Very high
+VAL,389,93.38,Very high
+LYS,390,91.81,Very high
+PRO,391,93.81,Very high
+ASN,392,94.12,Very high
+GLU,393,94.81,Very high
+THR,394,95.5,Very high
+PRO,395,94.0,Very high
+ILE,396,95.38,Very high
+PHE,397,96.75,Very high
+LEU,398,95.12,Very high
+LYS,399,94.0,Very high
+VAL,400,95.56,Very high
+LYS,401,94.38,Very high
+GLU,402,93.56,Very high
+ARG,403,93.88,Very high
+SER,404,93.38,Very high
+ARG,405,93.81,Very high
+TYR,406,93.69,Very high
+ASP,407,94.12,Very high
+ASP,408,92.88,Very high
+GLU,409,91.81,Very high
+LEU,410,90.25,Very high
+VAL,411,88.25,Confident
+PRO,412,91.12,Very high
+THR,413,89.5,Confident
+GLN,414,90.0,Very high
+GLN,415,91.38,Very high
+GLU,416,92.12,Very high
+GLU,417,92.12,Very high
+GLU,418,91.0,Very high
+TYR,419,92.19,Very high
+LYS,420,90.81,Very high
+PHE,421,91.94,Very high
+ASN,422,91.75,Very high
+MET,423,92.38,Very high
+VAL,424,90.75,Very high
+LEU,425,90.0,Very high
+SER,426,91.69,Very high
+ILE,427,92.62,Very high
+ILE,428,91.0,Very high
+LEU,429,92.19,Very high
+SER,430,93.31,Very high
+VAL,431,93.69,Very high
+LEU,432,92.62,Very high
+LEU,433,93.19,Very high
+GLY,434,93.25,Very high
+PHE,435,92.5,Very high
+TYR,436,91.0,Very high
+TYR,437,91.94,Very high
+ILE,438,91.56,Very high
+TYR,439,89.25,Confident
+THR,440,89.31,Confident
+LEU,441,87.0,Confident
+HIS,442,80.81,Confident
+ARG,443,76.5,Confident
+ALA,444,66.69,Low
