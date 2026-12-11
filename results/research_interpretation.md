@@ -26,18 +26,31 @@ The negative GRAVY value indicates slightly hydrophilic average sequence charact
 
 ## 4. Structural Analysis
 
-The AlphaFold model AF-P29704-F1 was visualized using Mol* Viewer.
+The AlphaFold-predicted ERG9 structure (AF-P29704-F1) was visualized using Mol* Viewer.
 
 - Model type: Predicted structure
 - Chain: A
 - Sequence length: 444 amino acids
 - Average pLDDT: 93.38
 
-The model showed prominent helical regions in the inspected cartoon representation.
+### DSSP Secondary-Structure Analysis
 
-UniProt annotates a transmembrane helix at residues 421–441.
+DSSP analysis was performed using the annotated AlphaFold structure.
 
-A quantitative secondary-structure assignment has not yet been performed.
+| Secondary structure | Residues | Percentage |
+|---|---:|---:|
+| Alpha helix | 306 | 68.92% |
+| 3-10 helix | 14 | 3.15% |
+| Pi helix | 5 | 1.13% |
+| Extended beta strand | 0 | 0.00% |
+| Isolated beta bridge | 2 | 0.45% |
+| Turn | 42 | 9.46% |
+| Bend | 19 | 4.28% |
+| Other / loop | 47 | 10.59% |
+
+The results indicate that the predicted ERG9 structure is alpha-helix-rich. No extended beta-strand assignments were detected.
+
+These assignments describe the predicted structure and do not establish experimental enzyme activity or stability.
 
 ## 5. AlphaFold Confidence Analysis
 
